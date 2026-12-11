@@ -10,10 +10,10 @@ Software developer from Indonesia (UTC+8). Most of what I ship is for Minecraft:
 
 ### Projects
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateDonutSMP-dark.svg"><a href="https://github.com/BeestoXd/UltimateDonutSMP"><img alt="UltimateDonutSMP" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateDonutSMP-light.svg"></a></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateDonutSMP-V2-dark.svg"><a href="https://github.com/BeestoXd/UltimateDonutSMP-V2"><img alt="UltimateDonutSMP V2" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateDonutSMP-V2-light.svg"></a></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-ChunkBase-Seed-Map-dark.svg"><a href="https://github.com/BeestoXd/ChunkBase-Seed-Map"><img alt="ChunkBase Seed Map" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-ChunkBase-Seed-Map-light.svg"></a></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateVirtualSpawner-dark.svg"><a href="https://github.com/BeestoXd/UltimateVirtualSpawner"><img alt="UltimateVirtualSpawner" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateVirtualSpawner-light.svg"></a></picture>
+<a href="https://github.com/BeestoXd/UltimateDonutSMP"><img alt="UltimateDonutSMP" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateDonutSMP-dark.svg"></a>
+<a href="https://github.com/BeestoXd/UltimateDonutSMP-V2"><img alt="UltimateDonutSMP V2" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateDonutSMP-V2-dark.svg"></a>
+<a href="https://github.com/BeestoXd/ChunkBase-Seed-Map"><img alt="ChunkBase Seed Map" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-ChunkBase-Seed-Map-dark.svg"></a>
+<a href="https://github.com/BeestoXd/UltimateVirtualSpawner"><img alt="UltimateVirtualSpawner" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateVirtualSpawner-dark.svg"></a>
 
 ### Stack
 
@@ -30,5 +30,5 @@ Software developer from Indonesia (UTC+8). Most of what I ship is for Minecraft:
 
 ### Activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/stats-dark.svg"><img alt="GitHub stats for BeestoXd" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/stats-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/streak-dark.svg"><img alt="Contribution streak for BeestoXd" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/streak-light.svg"></picture>
+<img alt="GitHub stats for BeestoXd" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/stats-dark.svg">
+<img alt="Contribution streak for BeestoXd" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/streak-dark.svg">
