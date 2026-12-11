@@ -8,8 +8,8 @@ Software developer who builds apps and Minecraft plugins · UTC+8
 
 ### 🔭 I'm currently working on
 
-<a href="https://github.com/BeestoXd/UltimateDonutSMP"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=BeestoXd&repo=UltimateDonutSMP&theme=dark&hide_border=true&description_lines_count=2" alt="UltimateDonutSMP" /></a>
-<a href="https://github.com/BeestoXd/UltimateDonutSMP-V2"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=BeestoXd&repo=UltimateDonutSMP-V2&theme=dark&hide_border=true&description_lines_count=2" alt="UltimateDonutSMP V2" /></a>
+<a href="https://github.com/BeestoXd/UltimateDonutSMP"><img src="https://github-stats-extended.vercel.app/api/pin/?username=BeestoXd&repo=UltimateDonutSMP&theme=dark&hide_border=true&description_lines_count=2" alt="UltimateDonutSMP" /></a>
+<a href="https://github.com/BeestoXd/UltimateDonutSMP-V2"><img src="https://github-stats-extended.vercel.app/api/pin/?username=BeestoXd&repo=UltimateDonutSMP-V2&theme=dark&hide_border=true&description_lines_count=2" alt="UltimateDonutSMP V2" /></a>
 
 ### 📊 GitHub stats
 
