@@ -2,7 +2,8 @@ name: Generate profile cards
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    # Every 30 minutes, off the top of the hour when GitHub delays scheduled runs the most.
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     branches:
@@ -26,12 +27,14 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p dist
+          # The card host caches identical URLs for days, so give each run its own URL.
+          CB="cb=$GITHUB_RUN_ID"
           get() { curl -fsSL --retry 3 --retry-delay 5 "$2" -o "dist/$1"; }
 
-          get stats-dark.svg "$STATS_HOST/api?username=$USER_NAME&show_icons=true&include_all_commits=true&card_width=400&$DARK"
+          get stats-dark.svg "$STATS_HOST/api?username=$USER_NAME&show_icons=true&include_all_commits=true&card_width=400&$DARK&$CB"
           get streak-dark.svg "https://streak-stats.demolab.com?user=$USER_NAME&card_width=400&$STREAK_DARK"
           for repo in UltimateDonutSMP UltimateDonutSMP-V2 ChunkBase-Seed-Map UltimateVirtualSpawner; do
-            get "pin-$repo-dark.svg" "$STATS_HOST/api/pin/?username=$USER_NAME&repo=$repo&description_lines_count=2&$DARK"
+            get "pin-$repo-dark.svg" "$STATS_HOST/api/pin/?username=$USER_NAME&repo=$repo&description_lines_count=2&$DARK&$CB"
           done
 
       - name: Push cards to the output branch
