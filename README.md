@@ -10,7 +10,6 @@ Software developer from Indonesia (UTC+8). Most of what I ship is for Minecraft:
 
 ### Projects
 
-<a href="https://github.com/BeestoXd/UltimateDonutSMP"><img alt="UltimateDonutSMP" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateDonutSMP-dark.svg"></a>
 <a href="https://github.com/BeestoXd/UltimateDonutSMP-V2"><img alt="UltimateDonutSMP V2" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateDonutSMP-V2-dark.svg"></a>
 <a href="https://github.com/BeestoXd/ChunkBase-Seed-Map"><img alt="ChunkBase Seed Map" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-ChunkBase-Seed-Map-dark.svg"></a>
 <a href="https://github.com/BeestoXd/UltimateVirtualSpawner"><img alt="UltimateVirtualSpawner" src="https://raw.githubusercontent.com/BeestoXd/BeestoXd/stats-output/pin-UltimateVirtualSpawner-dark.svg"></a>
