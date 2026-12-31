@@ -4,7 +4,7 @@
 
 Software developer from Indonesia (UTC+8). Most of what I ship is for Minecraft: server plugins for Paper, Spigot and Folia, plus a client mod for Fabric.
 
-[beestoxd.pages.dev](https://beestoxd.pages.dev/)
+[hellstar.site](https://hellstar.site/)
 
 <br clear="right">
 
